@@ -1,20 +1,20 @@
 {
-  "name": "web_pdb",
-  "package": "web-pdb",
-  "version": "1.0.0",
-  "title": "مكتبة web_pdb — مكتبة web_pdb للغة APL للغة APL",
-  "description": "مكتبة web_pdb للغة APL. كلمات عربية للغة APL تلف حزمة web_pdb.",
-  "entry": "web_pdb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "web-pdb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "web_pdb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-web_pdb"
+ "name": "web_pdb",
+ "package": "web-pdb",
+ "version": "1.0.0",
+ "title": "مكتبة web_pdb للغة APL",
+ "description": "مكتبة web_pdb للغة APL. كلمات عربية للغة APL تلف حزمة web_pdb.",
+ "entry": "web_pdb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "web-pdb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "web_pdb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-web_pdb"
 }
